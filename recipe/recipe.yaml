@@ -1,5 +1,5 @@
 context:
-  version: "0.3.0"
+  version: "0.3.1"
 
 package:
   name: spaday-lion
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/spaday-lion/spaday_lion-${{ version }}.tar.gz
-  sha256: 9a9b0637de8e76c63369a5efd13f831eb279f122bc8738c7b00105b2341b42cc
+  sha256: 15bd87bb606504ccd750ddc0290b8161208159590efa0f32bf82f88b85eb9f23
 
 build:
   number: 0
